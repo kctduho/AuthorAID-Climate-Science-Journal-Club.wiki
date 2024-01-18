@@ -22,7 +22,7 @@ Download: [Article](https://github.com/kctduho/AuthorAID-Climate-Science-Hub/blo
 
 Discussant: King Duho
 
-Moderator: Rhoda Akuaku
+Moderator: Stephen Bannah & Rhoda Akuaku
 
 
 
