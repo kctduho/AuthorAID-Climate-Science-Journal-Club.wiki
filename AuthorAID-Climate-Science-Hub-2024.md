@@ -5,7 +5,13 @@ There will be a minimum of one meeting per month. One within the 1st and the oth
 Depending on the need, additional sessions will be organised as and when needed.
 
 
+
+***
+
 ### # **UP NEXT**
+
+***
+
 
 ### # **Friday, January 26th 2024 [12:00 PM GMT, 5:30 PM IST (India); 6:00 AM CST]**
 
@@ -13,9 +19,16 @@ Greenstone, M., Leuz, C., & Breuer, P. (2023). Mandatory disclosure would reveal
 Download: [Article](https://github.com/kctduho/AuthorAID-Climate-Science-Hub/blob/main/Greenstone%2C%20M.%2C%20Leuz%2C%20C.%2C%20%26%20Breuer%2C%20P.%20(2023).%20Science%20Main.pdf) and [Appendix](https://github.com/kctduho/AuthorAID-Climate-Science-Hub/blob/main/Greenstone%2C%20M.%2C%20Leuz%2C%20C.%2C%20%26%20Breuer%2C%20P.%20(2023).%20Science%20Appendix.pdf).
 
 Discussant: King Duho
+
 Moderator: Rhoda Akuaku
 
 
+
+
+
+
+
+***
 
 
 **Friday, February 2nd 2024 [12:00 PM GMT, 5:30 PM IST (India); 6:00 AM CST]**
