@@ -1,0 +1,1 @@
+![](https://github.com/kctduho/AuthorAID-Climate-Science-Journal-Club/blob/main/AuthorAID%20Climate%20Science_.png)
