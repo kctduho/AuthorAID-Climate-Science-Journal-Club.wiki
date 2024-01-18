@@ -4,6 +4,8 @@ The focus will be to discuss the articles, focusing on the issues, methodology, 
 There will be a minimum of one meeting per month. One within the 1st and the other within the 3rd week of the month (except for January).
 Depending on the need, additional sessions will be organised as and when needed.
 
+Join the AuthorAID Climate Science Hub here: https://www.authoraid.info/en/community/online-journal-clubs/climate-science-online-journal-club/
+
 
 
 ***
