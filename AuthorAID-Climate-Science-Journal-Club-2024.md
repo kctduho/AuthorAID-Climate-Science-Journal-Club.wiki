@@ -1,4 +1,4 @@
-## **Journal Club Sessions for 2024**
+#### **Journal Club Sessions for 2024**
 The meetings will be held on Zoom with a facilitator and a discussant who will lead the discussions for each session.
 The focus will be to discuss the articles, focusing on the issues, methodology, results,  style of writing, and other issues, like the lessons that participants can learn from them for their research.
 There will be a minimum of one meeting per month. One within the 1st and the other within the 3rd week of the month (except for January).
@@ -22,7 +22,9 @@ Join the AuthorAID Climate Science Journal Club here: https://www.authoraid.info
 
 Christensen, H. B., Hail, L., & Leuz, C. (2021). Mandatory CSR and sustainability reporting: Economic analysis and literature review. Review of Accounting Studies, 26(3), 1176-1248. https://doi.org/10.1007/s11142-021-09609-5 (open access, download freely here)
 
+Discussant: King Duho
 
+Moderators: Stephen Bannah & Rhoda Akuaku
 
 
 ***
